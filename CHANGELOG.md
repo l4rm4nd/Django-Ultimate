@@ -1,3 +1,10 @@
+## [0.7.39](https://github.com/l4rm4nd/Django-Ultimate/compare/v0.7.38...v0.7.39) (2026-12-20)
+
+
+### Bug Fixes
+
+* bump django ([1dcb874](https://github.com/l4rm4nd/Django-Ultimate/commit/1dcb8740a8e5feb362a9f2974a3c3cf3b1f71951))
+
 ## [0.7.38](https://github.com/l4rm4nd/Django-Ultimate/compare/v0.7.37...v0.7.38) (2026-08-31)
 
 
@@ -25,11 +32,4 @@
 ### Bug Fixes
 
 * bump Django fix CVEs ([1fcda15](https://github.com/l4rm4nd/Django-Ultimate/commit/1fcda1534d0c6363a14971083ddbc5d388f2e38b))
-
-## [0.7.34](https://github.com/l4rm4nd/Django-Ultimate/compare/v0.7.33...v0.7.34) (2026-04-07)
-
-
-### Bug Fixes
-
-* bump base image ([8b2bb22](https://github.com/l4rm4nd/Django-Ultimate/commit/8b2bb2293799f8846d999cfd9b7f7122c68e1b76))
 
